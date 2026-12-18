@@ -1,0 +1,12 @@
+# Changelog
+
+## 1.0.1
+
+- Corrected the Layer Mix cursor in SEL. It now moves toward SECONDARY as MIX increases. Audio gain law, stored parameters and preset data are unchanged.
+- Confirmed this correction on the project's FM-1. Offline checks found identical audio across 19,456,000 stereo frames, and the application update and rollback passed in simulation.
+
+## 1.0
+
+- First stable v1.0-series package based on v0.9 FX/EDIT, with versioned startup and its own firmware identity.
+- Retains the original GRAIN delay, the eight stable effects, three instrument banks, both themes and the factory and user preset structure.
+- The v0.9 base passed the project's physical performance checks. The v1.0 package was validated offline for audio, preset compatibility and rollback.
