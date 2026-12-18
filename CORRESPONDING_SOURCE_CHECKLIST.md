@@ -1,9 +1,7 @@
-# Distribution status and corresponding source
+# Corresponding source for v1.0.1
 
-The public v1.0.1 release contains source code and documentation. No installable firmware or recorded sample banks are included in this repository. See [LICENSING.md](LICENSING.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for attribution and the terms of each component.
+The v1.0.1 release provides the installable firmware and a matching source archive. The archive contains the firmware source, build and installation scripts, required generated sample-bank header, documentation and third-party notices. Build tools and vendor SDK inputs are obtained as described in [BUILDING.md](BUILDING.md); their licenses and hashes are documented in this repository.
 
-Before distributing an object-code package, verify the rights to convey all included material and the scope of corresponding source under GPLv3 section 6. The public statements about freeware use do not explicitly confirm redistribution of the processed banks. The decision to rely on them for freeware use is documented in LICENSING.md. Do not treat this checklist as a grant of rights.
+The firmware code is GPL-3.0-only. The sample recordings and their processed banks are credited to Bernie Kornowicz (Taijiguy) / Leisureland and remain under his published freeware terms, separate from the software license. This release is free of charge and is not a commercial or for-profit product. The project relies on the author's public statements regarding freeware use and includes the required source attribution.
 
-For any future binary release, provide the matching corresponding source and required build and installation scripts through a GPLv3 section 6 compliant method. Confirm which sample inputs and generated tables must accompany it and may lawfully be distributed. Keep the vendor toolchain and SDK terms separate. Record the exact source revision and SHA-256 of the package.
-
-The local build procedure is in [BUILDING.md](BUILDING.md). Installation and recovery are described in [INSTALLATION.md](INSTALLATION.md).
+The source archive is `mellodron-v1.0.1-source.zip`; verify it with the SHA-256 manifest attached to the release. The package was built for FM-1; physical testing is confirmed for Puya `0x856014`. See [INSTALLATION.md](INSTALLATION.md) for the hardware scope and safe update procedure.
