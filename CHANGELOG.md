@@ -22,4 +22,4 @@
 
 ## v1.0.1 package identity correction
 
-- Reissued the installer with package identity `FM-1_972` because `FM-1_971` conflicts with an existing Firmware Hub listing. The application and loader image are unchanged; only the package identity/check data and resulting SHA-256 differ.
+- Rebuilt the release with project-specific identity `FM-1_971000101`, consistently embedded in the application and package. This replaces the earlier identity, which overlapped another Firmware Hub project's reserved range. Audio, DSP and user-facing behavior are unchanged. Retest this exact package on hardware before publication.
