@@ -1,6 +1,6 @@
 # Build mellodron v1.0.1 for FM-1
 
-The v1.0.1 corresponding-source archive builds the same application and update package as the tested reference. It includes the exact generated sample-bank header used by that firmware. To regenerate that header from the original recordings instead, follow the local sample preparation steps below. Vendor tools and SDK binaries are obtained locally. Building does not connect to or update the device.
+The v1.0.1 source tree and corresponding-source archive build the same application and update package as the tested reference. They include the exact generated sample-bank header used by that firmware. To regenerate that header from the original recordings instead, follow the local sample preparation steps below. Vendor tools and SDK binaries are obtained locally. Building does not connect to or update the device.
 
 ## Requirements
 
@@ -11,7 +11,7 @@ The v1.0.1 corresponding-source archive builds the same application and update p
 
 ## Local recordings and bank generation
 
-The corresponding-source archive includes the generated bank used in the released firmware, with Bernie Kornowicz (Taijiguy) / Leisureland attribution and its original freeware terms. To regenerate it, obtain the WAV recordings separately and use them under their original terms. Keep the original WAV archives local; they are not included in the repository or release source archive. [Recording terms](LICENSING.md#recorded-sound-banks).
+The tracked `firmware/gen/mel_tapes.h` contains the generated bank used in the released firmware, with Bernie Kornowicz (Taijiguy) / Leisureland attribution and its original freeware terms. To regenerate it, obtain the WAV recordings separately and use them under their original terms. The original WAV archives are not included in the repository or release source archive. [Recording terms](LICENSING.md#recorded-sound-banks).
 
 - [MkII Flute WAV archive](https://web.archive.org/web/20240717141129/http://www.leisureland.us/audio/MellotronSamples/MkII%20Flute.zip)
 - [MkII Violins WAV archive](https://web.archive.org/web/20230210165402/http://www.leisureland.us/audio/MellotronSamples/MkII%20Violins.zip)

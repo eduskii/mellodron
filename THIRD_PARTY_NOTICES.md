@@ -30,7 +30,7 @@ M-VAVE, FM-1, Mellotron, Felucca and other product names belong to their respect
 | Terminus and Libre Baskerville | Build uses the retained monospace raster headers and a 146 × 26 Libre Baskerville wordmark mask. Keep SIL OFL notices and document the exact editable font inputs and final raster procedure. Individual asset headers and font notice files carry the relevant lineage. |
 | Native screenshots | Rendered from the stable firmware in two themes. These captures show the same project artwork and separately licensed inherited visual components. |
 
-The eight FLUTE files obtained from the Strudel mirror match the archived Leisureland WAVs byte for byte. See the [comparison](licenses/FLUTE-COMPARISON.csv) and [LICENSING.md](LICENSING.md#recorded-sound-banks).
+The generated sample-bank source header `firmware/gen/mel_tapes.h` is included to provide the corresponding source for the installable firmware. The eight FLUTE files obtained from the Strudel mirror match the archived Leisureland WAVs byte for byte. See the [comparison](licenses/FLUTE-COMPARISON.csv) and [LICENSING.md](LICENSING.md#recorded-sound-banks).
 
 Project-artwork provenance and intended terms are recorded in [LICENSING.md](LICENSING.md#project-artwork). The three verified SDK binaries retain JieLi's copyright and separate [Apache-2.0 terms](licenses/JIELI-APACHE-2.0.txt).
 

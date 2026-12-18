@@ -15,3 +15,7 @@
 
 - Prepared the installable FM-1 `.fwsc` with its corresponding source archive and SHA-256 manifest.
 - Updated release, installation and licensing documentation for direct freeware distribution with sample credits.
+
+### Corresponding-source completion
+
+- Added the exact generated sample-bank header to the public source tree and aligned `fmhub.json` with the Hub sound-source field format. The firmware binary and DSP are unchanged.

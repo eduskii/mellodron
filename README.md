@@ -18,7 +18,7 @@ For the controls, see the [PDF user manual](mellodron-v1.0.1-user-manual.pdf) or
 
 ## Source and build
 
-The project source is provided under **GPL-3.0-only**. The corresponding source archive includes the generated sample-bank data used by the v1.0.1 firmware. See [BUILDING.md](BUILDING.md), [LICENSING.md](LICENSING.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for build inputs, attribution and the separate terms applying to the recordings.
+The project source is provided under **GPL-3.0-only**. The repository and matching source archive include the generated sample-bank data used by the v1.0.1 firmware. See [BUILDING.md](BUILDING.md), [LICENSING.md](LICENSING.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for build inputs, attribution and the separate terms applying to the recordings.
 
 The project FM-1 with Puya P25Q80 (JEDEC `0x856014`) was physically tested. UC25HQ80 (`0xB36014`) is handled by the firmware but has not been physically validated with v1.0.1.
 

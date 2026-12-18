@@ -18,11 +18,11 @@ In December 2008, Kornowicz identified the Leisureland recordings as his and pub
 
 ## Corresponding source and release
 
-The v1.0.1 release includes an installable `.fwsc` and a matching source archive, `mellodron-v1.0.1-source.zip`. The archive contains the firmware code, build and installation scripts, required generated sample-bank header, and the applicable notices. The compiler and vendor SDK inputs are obtained as described in [BUILDING.md](BUILDING.md), with their licensing and hashes documented separately.
+The v1.0.1 release includes an installable `.fwsc` and a matching source archive, `mellodron-v1.0.1-source.zip`. The public source tree and archive contain the firmware code, build and installation scripts, required generated sample-bank header, and applicable notices. The compiler and vendor SDK inputs are obtained as described in [BUILDING.md](BUILDING.md), with their licensing and hashes documented separately.
 
 The firmware code is distributed under GPL-3.0-only. The audio recordings and processed sample banks are credited to Bernie Kornowicz (Taijiguy) / Leisureland and remain under their original freeware terms. mellodron is distributed free of charge and without monetization, relying on the author's public statements about freeware use and preserving attribution. The audio terms are separate from the software license.
 
-The release provides the corresponding source for the installable package and SHA-256 checksums. See [CORRESPONDING_SOURCE_CHECKLIST.md](CORRESPONDING_SOURCE_CHECKLIST.md), [BUILDING.md](BUILDING.md) and [INSTALLATION.md](INSTALLATION.md).
+The corresponding source and SHA-256 checksums are provided with the installable package. For catalogues that require source at the release tag, that tag must include the same generated sample-bank header. See [CORRESPONDING_SOURCE_CHECKLIST.md](CORRESPONDING_SOURCE_CHECKLIST.md), [BUILDING.md](BUILDING.md) and [INSTALLATION.md](INSTALLATION.md).
 
 ## Project artwork
 
