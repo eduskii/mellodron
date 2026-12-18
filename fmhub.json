@@ -1,0 +1,11 @@
+{
+  "displayname": "mellodron",
+  "author": "eduskii",
+  "what": "A tape-inspired ambient instrument for the M-VAVE FM-1. Layer Flute, Strings and Choir, shape them with tape effects, granular delay and reverbs, and perform with an arpeggiator and sequencer.",
+  "kinds": [
+    "synth"
+  ],
+  "image": "screenshots/ivory-home.png",
+  "color": "#943B32",
+  "sounds": "Bernie Kornowicz (Taijiguy) / Leisureland. Public statements permit freeware use (2008 and 2021); see LICENSING.md for scope and redistribution status."
+}

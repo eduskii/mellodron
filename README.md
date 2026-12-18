@@ -6,6 +6,12 @@ mellodron brings three tape-inspired instruments, Layer, LO-FI, variable tape sp
 
 The first public source release is v1.0.1. The 1.0.1 patch corrects the direction of the Layer Mix cursor. The original granular delay is the one included in this series.
 
+## Get started
+
+The [v1.0.1 release](https://github.com/eduskii/mellodron/releases/tag/v1.0.1) currently provides the source and PDF manual. It does not include an installable `.fwsc` download. To run it on an FM-1, follow the [local build instructions](BUILDING.md), then the [installation and recovery guide](INSTALLATION.md).
+
+If you are looking for the controls first, open the [PDF manual](mellodron-v1.0.1-user-manual.pdf) or [quick reference](QUICK_REFERENCE.md).
+
 [User manual](USER_MANUAL.md) · [PDF manual](mellodron-v1.0.1-user-manual.pdf) · [Quick reference](QUICK_REFERENCE.md) · [Installation and compatibility](INSTALLATION.md) · [Build from source](BUILDING.md) · [Changes](CHANGELOG.md)
 
 | MODEL D | M400 IVORY |

@@ -1,6 +1,6 @@
 # Installation and recovery
 
-Use this procedure with a package generated and verified locally using [BUILDING.md](BUILDING.md). For the v1.0 series, prefer **v1.0.1 (FM-1_971)**. v1.0 uses FM-1_970. The package is for the M-VAVE FM-1.
+The public v1.0.1 release currently contains no downloadable `.fwsc`. First generate and verify the package using [BUILDING.md](BUILDING.md), then follow the steps below. The GitHub source ZIP is not an installable firmware package. For the v1.0 series, prefer **v1.0.1 (FM-1_971)**. v1.0 uses FM-1_970. The package is for the M-VAVE FM-1.
 
 | Hardware | Evidence and scope |
 | --- | --- |
