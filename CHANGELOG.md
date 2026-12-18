@@ -19,3 +19,7 @@
 ### Corresponding-source completion
 
 - Added the exact generated sample-bank header to the public source tree and aligned `fmhub.json` with the Hub sound-source field format. The firmware binary and DSP are unchanged.
+
+## v1.0.1 package identity correction
+
+- Reissued the installer with package identity `FM-1_972` because `FM-1_971` conflicts with an existing Firmware Hub listing. The application and loader image are unchanged; only the package identity/check data and resulting SHA-256 differ.

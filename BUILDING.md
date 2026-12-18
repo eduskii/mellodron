@@ -55,6 +55,6 @@ sh build.sh --release 1.0.1 --board fm1
 shasum -a 256 build/mellodron-v1.0.1.fwsc
 ```
 
-The output is `build/mellodron-v1.0.1.fwsc`, 612,230 bytes, identity `FM-1_971`. Verify it against `96aab7121d6fe2bf5209652b4d891b71b02c8075ceaefb0587629731ed9fd9be`. This is a reference hash for a locally built package. A mismatch calls for checking the inputs before attempting installation. [Installation and hardware](INSTALLATION.md).
+The output is `build/mellodron-v1.0.1.fwsc`, 612,230 bytes, identity `FM-1_972`. Verify it against `e148facbccd68535088c2930083b21ea683b40d6ae8028bd28abd33a1713dbeb`. This is the reference hash for the v1.0.1 package reissued with unique identity `FM-1_972`; the logical firmware image is unchanged from the physically tested package previously labeled `FM-1_971`. A mismatch calls for checking the inputs before attempting installation. [Installation and hardware](INSTALLATION.md).
 
 The firmware source matches v1.0.1, revision `0b32e696d543861a5e9df4863fef98bde4775937`. The distribution tree uses a fresh Git history and credits the inherited code in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

@@ -325,7 +325,7 @@ def main():
             raise SystemExit(f"--release {a.release}: use X.Y, X.Y.Z or X.Y-suffix, one digit each")
         PRODUCT = BOARD_PREFIX[BOARD] + m[2]
         if BOARD == "fm1" and (m[1], m[2]) == ("1", "0"):
-            PRODUCT = "FM-1_971" if m[3] == ".1" else "FM-1_970"  # Keep the 1.0 release distinct from the development ID.
+            PRODUCT = "FM-1_972" if m[3] == ".1" else "FM-1_970"  # v1.0.1: unique Hub identity; app image unchanged.
         VERSION = m[1] + "." + m[2] + (m[3] or "")
         name = f"mellodron-v{a.release}{suffix}.fwsc"
     fm1pkg_make.SDK = a.sdk
