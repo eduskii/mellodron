@@ -23,3 +23,7 @@
 ## v1.0.1 package identity correction
 
 - Rebuilt the release with project-specific identity `FM-1_971000101`, consistently embedded in the application and package. This replaces the earlier identity, which overlapped another Firmware Hub project's reserved range. Audio, DSP and user-facing behavior are unchanged. Retest this exact package on hardware before publication.
+
+## v1.0.1 documentation refresh
+
+- Clarifies that the installable `.fwsc` is downloadable from the release; compiling from source is optional. Updated the PDF manual and release description to match.

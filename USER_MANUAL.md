@@ -2,7 +2,7 @@
 
 *A tape-inspired ambient instrument for the M-VAVE FM-1*
 
-Version 1.0.1. For hardware and package compatibility, see [Installation](INSTALLATION.md). The firmware package is built locally using [BUILDING.md](BUILDING.md).
+Version 1.0.1. Download the installable firmware from the [GitHub v1.0.1 release](https://github.com/eduskii/mellodron/releases/tag/v1.0.1). For hardware and package compatibility, see [Installation](INSTALLATION.md). To build from source, see [BUILDING.md](BUILDING.md).
 
 ## Getting started
 
